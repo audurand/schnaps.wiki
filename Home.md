@@ -30,9 +30,9 @@ This plugin enables using the simulator for Monte Carlo reinforcement learning.
 ## Applications
 Several medical decision applications have been used to validate the simulator and its plugins.
 
-The simulation system, the basic plugins (`Operators`, `Control` and `Data`) and the medical plugin `Meds` have been validated using several medical decision applications. The simulation models have been designed in collaboration with health care specialists. The output results have also been validated by health care professionals based on the literature. The simulation parameters describing these applications can be found [here](http://code.google.com/p/schnaps/source/browse/#hg%2FApplications%2FSCHNAPS).
+The simulation system, the basic plugins (`Operators`, `Control` and `Data`) and the medical plugin `Meds` have been validated using several medical decision applications. The simulation models have been designed in collaboration with health care specialists. The output results have also been validated by health care professionals based on the literature. The simulation parameters describing these applications can be found [here](https://github.com/audurand/schnaps/tree/master/Applications/SCHNAPS).
 
-The `Learning` plugin has been validated using real medical applications and synthetic application. The simulation parameters describing these applications can be found [here](http://code.google.com/p/schnaps/source/browse/#hg%2FApplications%2FSCHNAPS-Learning).
+The `Learning` plugin has been validated using real medical applications and synthetic application. The simulation parameters describing these applications can be found [here](https://github.com/audurand/schnaps/tree/master/Applications/SCHNAPS-Learning).
 
 ## How to cite SCHNAPS
 
