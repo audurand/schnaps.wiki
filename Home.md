@@ -39,15 +39,15 @@ The `Learning` plugin has been validated using real medical applications and syn
 Authors of scientific papers based on results using SCHNAPS are encouraged to cite the following paper.
 
 <pre>
-@article{Durand2012,<br>
-title={Population-Based Simulation for Public Health: Generic Software Infrastructure and Its Application to Osteoporosis},<br>
-author={Durand, Audrey and Gagn\'e, Christian and Nshimyumukiza, L\'eon and Gagnon, Mathieu and Rousseau, Fran\c{c}ois and Gigu\`ere, Yves and Reinharz, Daniel},<br>
-journal={IEEE Transactions on Systems, Man and Cybernetics, Part A: Systems and Humans},<br>
-volume={42},<br>
-number={6},<br>
-pages={1396--1409},<br>
-year={2012}<br>
-}<br>
+@article{Durand2012,
+title={Population-Based Simulation for Public Health: Generic Software Infrastructure and Its Application to Osteoporosis},
+author={Durand, Audrey and Gagn\'e, Christian and Nshimyumukiza, L\'eon and Gagnon, Mathieu and Rousseau, Fran\c{c}ois and Gigu\`ere, Yves and Reinharz, Daniel},
+journal={IEEE Transactions on Systems, Man and Cybernetics, Part A: Systems and Humans},
+volume={42},
+number={6},
+pages={1396--1409},
+year={2012}
+}
 </pre>
 
 ## Publications on SCHNAPS
